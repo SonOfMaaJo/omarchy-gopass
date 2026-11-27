@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "sonofmaajo.gopass",
+  "name": "Gopass",
+  "version": "1.0.1",
+  "author": "sonofmaajo",
+  "description": "Copier, ajouter ou générer un mot de passe gopass",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Gopass", "description": "Copier, ajouter ou générer un mot de passe gopass", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}
